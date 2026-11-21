@@ -816,6 +816,7 @@ h2.news-title::after{display:none}
 
 /* Home: Dean's message feature */
 .dean-feature{max-width:1100px;margin:0 auto;background:#fff;border-top:6px solid var(--gold);padding:44px 40px;box-shadow:0 12px 34px rgba(29,21,72,.08);text-align:center;border-radius:16px}
+.dean-feature + .dean-feature{margin-top:48px}
 .dean-title{margin:0 0 36px;font-size:clamp(1.6rem,3vw,2.3rem);color:var(--purple);font-weight:400}
 .dean-body{display:flex;flex-direction:column;align-items:center;gap:32px;max-width:900px;margin:0 auto}
 .dean-person{display:flex;flex-direction:column;align-items:center;text-align:center}
@@ -1102,8 +1103,9 @@ strong,small,p,li,dt,dd,h1,h2,h3,h4,h5,h6,blockquote,figcaption,td,th{overflow-w
 #anti-ragging .ar-card h3 .ico{width:22px;height:22px;color:var(--gold)}
 #anti-ragging .ar-card:not(.committee) li{padding:5px 0;border-bottom:1px solid var(--line)}
 #anti-ragging .ar-card:not(.committee) li:last-child{border-bottom:0}
+#anti-ragging .ar-card.committee li{margin-bottom:12px;line-height:1.5}
 #anti-ragging .ar-card.committee li strong{color:var(--ink)}
-#anti-ragging .ar-card.committee li a{display:inline-flex;align-items:center;gap:6px}
+#anti-ragging .ar-card.committee li a{display:inline-flex;align-items:center;gap:6px;margin-top:2px}
 #anti-ragging .ar-card.committee li a .ico{width:14px;height:14px;opacity:.7}
 #anti-ragging .ar-btns .btn{border-radius:999px;padding:14px 32px;box-shadow:0 10px 24px rgba(29,21,72,.16);transition:background .2s,color .2s,transform .2s,box-shadow .2s}
 #anti-ragging .ar-btns .btn.primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(29,21,72,.24)}
@@ -1114,7 +1116,7 @@ strong,small,p,li,dt,dd,h1,h2,h3,h4,h5,h6,blockquote,figcaption,td,th{overflow-w
 }
 
 #anti-ragging .ar-card h3{justify-content:center;text-align:center}
-#anti-ragging .ar-card ul{text-align:left}
+#anti-ragging .ar-card ul{text-align:left;list-style-position:outside;padding-left:1.25rem}
 #anti-ragging .ar-note{text-align:left}
 
 /* Student Well-being page */

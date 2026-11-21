@@ -1,0 +1,6 @@
+﻿AGENTS.md
+.firecrawl/
+.venv/
+__pycache__/
+*.tmp
+scratch_*
