@@ -350,9 +350,12 @@ table.contacts td{font-size:.98rem}
 table.contacts td:first-child{color:var(--muted)}
 table.contacts td:nth-child(2){font-weight:500;white-space:nowrap}
 #anti-ragging .ar-grid{grid-template-columns:repeat(2,1fr)}
-.ar-card.committee{grid-column:1/-1}
+.ar-card.committee,.ar-card.squad{grid-column:1/-1}
 .ar-card.committee ul{columns:2;column-gap:40px}
-.ar-card.committee li{break-inside:avoid}
+.ars-grid{display:grid;grid-template-columns:repeat(2,1fr);column-gap:40px;text-align:left}
+.ars-grid ul{margin:0;padding-left:1.25rem;list-style-position:outside;columns:auto}
+.ar-card.committee li,.ar-card.squad li{break-inside:avoid}
+.ar-notice-ref{margin:-4px 0 16px;color:var(--muted);font-size:.9rem;font-weight:500}
 .ar-note{margin:14px 0 0;padding-top:12px;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
 .helpline .hostel-lines{display:block;margin-top:12px;line-height:1.7}
 .helpline .hostel-lines a{display:inline;color:#fff;font-size:1rem;font-weight:700;letter-spacing:0;white-space:nowrap}
@@ -616,6 +619,7 @@ td.act{text-align:right}
   .pcard.xl,.pcard.lg{width:100%}
   .hostels{grid-template-columns:1fr}
   .ar-card.committee ul{columns:1}
+  .ars-grid{grid-template-columns:1fr;gap:0}
   #anti-ragging .ar-grid{grid-template-columns:1fr}
   .meals strong{font-size:.95rem}
 }
@@ -1101,12 +1105,12 @@ strong,small,p,li,dt,dd,h1,h2,h3,h4,h5,h6,blockquote,figcaption,td,th{overflow-w
 #anti-ragging .ar-card{border-radius:14px}
 #anti-ragging .ar-card h3{display:flex;align-items:center;gap:10px}
 #anti-ragging .ar-card h3 .ico{width:22px;height:22px;color:var(--gold)}
-#anti-ragging .ar-card:not(.committee) li{padding:5px 0;border-bottom:1px solid var(--line)}
-#anti-ragging .ar-card:not(.committee) li:last-child{border-bottom:0}
-#anti-ragging .ar-card.committee li{margin-bottom:12px;line-height:1.5}
-#anti-ragging .ar-card.committee li strong{color:var(--ink)}
-#anti-ragging .ar-card.committee li a{display:inline-flex;align-items:center;gap:6px;margin-top:2px}
-#anti-ragging .ar-card.committee li a .ico{width:14px;height:14px;opacity:.7}
+#anti-ragging .ar-card:not(.committee):not(.squad) li{padding:5px 0;border-bottom:1px solid var(--line)}
+#anti-ragging .ar-card:not(.committee):not(.squad) li:last-child{border-bottom:0}
+#anti-ragging .ar-card.committee li,#anti-ragging .ar-card.squad li{margin-bottom:12px;line-height:1.5}
+#anti-ragging .ar-card.committee li strong,#anti-ragging .ar-card.squad li strong{color:var(--ink)}
+#anti-ragging .ar-card.committee li a,#anti-ragging .ar-card.squad li a{display:inline-flex;align-items:center;gap:6px;margin-top:2px}
+#anti-ragging .ar-card.committee li a .ico,#anti-ragging .ar-card.squad li a .ico{width:14px;height:14px;opacity:.7}
 #anti-ragging .ar-btns .btn{border-radius:999px;padding:14px 32px;box-shadow:0 10px 24px rgba(29,21,72,.16);transition:background .2s,color .2s,transform .2s,box-shadow .2s}
 #anti-ragging .ar-btns .btn.primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(29,21,72,.24)}
 #anti-ragging .ar-btns .btn.ghost:hover{background:var(--purple);color:#fff;transform:translateY(-2px);box-shadow:0 14px 30px rgba(29,21,72,.2)}
